@@ -67,7 +67,7 @@ const server = http.createServer(async (req, res) => {
       if (rig) return html(res, rigPage(rig));
     }
     // v2's on-site submit moved back to the GitHub issue form; keep old links working.
-    if (read && url.pathname === '/submit') return send(res, 301, '', 'text/plain', { location: 'https://github.com/ponzgpt/stacksnracks/issues/new?template=rig.yml' });
+    if (read && url.pathname === '/submit') return send(res, 301, '', 'text/plain', { location: 'https://github.com/javierponz/stacksnracks/issues/new?template=rig.yml' });
     send(res, 404, 'not found', 'text/plain');
   } catch (e) {
     console.error(e);
